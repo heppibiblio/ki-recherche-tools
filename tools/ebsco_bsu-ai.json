@@ -2,7 +2,7 @@
     "id": "ebsco_bsu-ai",
     "name": "EBSCO BSU AI",
     "cost_type": "Campuslizenz",
-    "data_basis": "ebsco",
+    "data_basis": "EBSCO",
     "data_basis_url": "",
     "libkey": true,
     "url": "",
